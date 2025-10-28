@@ -9,3 +9,5 @@ plotly==6.3.1
 ipykernel==7.0.1
 jupyterlab==4.4.10
 ipynbname==2025.8.0.0
+tensorboard
+matplotlib
